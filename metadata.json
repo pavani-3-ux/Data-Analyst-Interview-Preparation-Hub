@@ -1,0 +1,6 @@
+{
+  "name": "Data Analyst Interview Preparation Hub",
+  "description": "An all-in-one premium SaaS preparation hub for aspiring Data Analysts with interactive SQL, Python playgrounds, statistics tutoring, business case reviews, AI-powered mock interviews, resume and portfolio analysis, and integrated progress dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
